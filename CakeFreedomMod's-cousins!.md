@@ -1,0 +1,1 @@
+CakeFreedomMod's cousins is iRedemptFreedomMod, RubyFreedomMod, FreedomOpRemastered, and TotalFreedomMod!
